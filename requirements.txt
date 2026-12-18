@@ -1,0 +1,7 @@
+-i https://pypi.org/simple
+markdown-it-py==4.4.0; python_version >= '3.10'
+mdurl==0.1.2; python_version >= '3.7'
+pygments==2.21.0; python_version >= '3.9'
+python-dateutil==4.0.0; python_version >= '3.11'
+rich==15.0.0; python_full_version >= '3.9.0'
+tzdata==2026.6; python_version >= '2'
