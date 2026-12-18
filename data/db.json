@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alex",
+      "email": "alex@example.com",
+      "project_ids": [
+        1
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "CLI Tool",
+      "owner_id": 1,
+      "description": "",
+      "due_date": "2026-12-31",
+      "task_ids": [
+        1
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Implement add-task",
+      "project_id": 1,
+      "assigned_to": "Alex",
+      "status": "Complete",
+      "contributors": [
+        "Alex"
+      ]
+    }
+  ]
+}
